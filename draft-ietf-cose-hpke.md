@@ -810,7 +810,7 @@ but may not be guaranteed by non-AEAD ciphers.
 #  IANA Considerations {#IANA}
 
 This document requests IANA to add new values to the 'COSE Algorithms' and to
-the 'COSE Header Parameters' registries.
+the 'COSE Header Algorithm Parameters' registries.
 
 ## Designated Expert Guidance {#designated-expert-guidance}
 
@@ -850,9 +850,9 @@ The following values apply to all of these registrations:
 | HPKE-7-KE | TBD21 (Assumed: 53) | COSE HPKE Key Encryption using DHKEM(P-256, HKDF-SHA256) KEM, HKDF-SHA256 KDF, and AES-256-GCM AEAD. |
 {: #iana-algs title="COSE Algorithms Registrations"}
 
-## COSE Header Parameters
+## COSE Header Algorithm Parameters
 
-### ek Header Parameter
+### ek Header Algorithm Parameter
 
 -  Name: ek
 -  Label: TBD11 (Assumed: -4)
@@ -861,7 +861,7 @@ The following values apply to all of these registrations:
 -  Description: HPKE encapsulated key
 -  Reference: [[TBD: This RFC]]
 
-### psk_id Header Parameter
+### psk_id Header Algorithm Parameter
 
 -  Name: psk_id
 -  Label: TBD12 (Assumed: -5)
